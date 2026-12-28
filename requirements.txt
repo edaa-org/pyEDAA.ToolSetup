@@ -1,2 +1,2 @@
-pyTooling[yaml] ~= 10.7
+pyTooling[yaml] ~= 10.10
 pyEDAA.CLITool ~= 0.5.0
