@@ -6,6 +6,21 @@ News
 See :gh:`pyEDAA.ToolSetup Release Pages <edaa-org/pyEDAA.ToolSetup/releases>` for detail release notes on every release.
 
 
+Version 0.7.0 (2026)
+********************
+
+.. topic:: :gh:`v0.7.0 - unreleased <edaa-org/pyEDAA.ToolSetup/releases/v0.7.0>`
+
+   .. rubric:: Changes
+
+   * pyTooling 10.10 is required.
+
+   .. rubric:: Documentation
+
+   * The documentation is built with pyTooling.Sphinx 1.4 and its common style. The dependency tables read the license
+     overrides shared by every repository.
+
+
 Version 0.6.0 (2026)
 ********************
 
